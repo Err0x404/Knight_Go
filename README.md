@@ -1,6 +1,32 @@
-# Knight Go 2.0.8
 
-Knight Go is a desktop Go strategy game built with Python and `pygame-ce`. A rock-paper-scissors magic duel decides who picks a knight first and plays Black, and captures trigger character-specific battles. The board supports seasonal weather, move suggestions, and a draggable minimap.
+<!-- 圖片置中 -->
+<p align="center">
+  <img src="./pictures/BANNER.png" width="600" alt="Banner">
+</p>
+
+# Knight Go
+
+- Knight Go is a desktop Go strategy game built with Python and `pygame-ce`. 
+<p align="center">
+  <img src="./pictures/screenshot_201.png" width="600" alt="Banner">
+</p>
+
+- A rock-paper-scissors magic duel decides who picks a knight first and plays Black,.
+<p align="center">
+  <img src="./pictures/screenshot_02.png" width="600" alt="Banner">
+</p>
+
+- And captures trigger character-specific battles. 
+<p align="center">
+  <img src="./pictures/screenshot_03.png" width="600" alt="Banner">
+  <img src="./pictures/screenshot_04.png" width="600" alt="Banner">
+</p>
+
+
+- The board supports seasonal weather, move suggestions, and a draggable minimap.
+  <p align="center">
+  <img src="./pictures/screenshot_05.png" width="600" alt="Banner">
+</p>
 
 ## Downloads (Prebuilt Binaries)
 
