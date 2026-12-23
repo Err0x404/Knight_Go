@@ -5,6 +5,7 @@
 <p align="center">
   <img src="./pictures/BANNER.png" width="600" alt="Banner">
 </p>
+
 - Knight Go is a desktop Go strategy game built with Python and `pygame-ce`. 
 <p align="center">
   <img src="./pictures/screenshot_201.png" width="600" alt="Banner">
