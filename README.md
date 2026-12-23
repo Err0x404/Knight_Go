@@ -1,11 +1,10 @@
 
+# Knight Go
+
 <!-- 圖片置中 -->
 <p align="center">
   <img src="./pictures/BANNER.png" width="600" alt="Banner">
 </p>
-
-# Knight Go
-
 - Knight Go is a desktop Go strategy game built with Python and `pygame-ce`. 
 <p align="center">
   <img src="./pictures/screenshot_201.png" width="600" alt="Banner">
@@ -29,6 +28,8 @@
 </p>
 
 ## Downloads (Prebuilt Binaries)
+- Git Hub Releases
+https://github.com/Err0x404/Knight_Go/releases
 
 Grab the archive for your OS from the repository's **Releases** page. Extract the full bundle so bundled assets and config files stay intact:
 
@@ -78,8 +79,4 @@ python -m unittest discover -s tests -v
 
 Source code is distributed under the **GNU General Public License, version 3 only (SPDX: `GPL-3.0-only`)**. See [LICENSE](https://www.google.com/search?q=LICENSE) for the full terms. Python, `pygame-ce`, and NumPy are installed separately and retain their respective licenses; note any separate source or usage terms for bundled art or audio where applicable.
 
-```
 
-Match the archive and executable names in the table to your actual release assets, and place `LICENSE` at the repo root before pushing.
-
-```
